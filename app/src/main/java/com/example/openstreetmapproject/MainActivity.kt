@@ -42,7 +42,10 @@ class MainActivity : AppCompatActivity() {
             startActivity(intent) }
         btn3.setOnClickListener { val intent:Intent = Intent(this, CurrentLocation::class.java)
             startActivity(intent) }
-        btn4.setOnClickListener {  }
+        btn4.setOnClickListener {
+            val intent:Intent = Intent(this, PolyLineOnMap::class.java)
+            startActivity(intent)
+        }
         btn5.setOnClickListener {  }
     }
     private fun requestUserPermissions() {
