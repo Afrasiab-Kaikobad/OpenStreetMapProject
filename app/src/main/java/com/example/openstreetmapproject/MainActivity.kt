@@ -37,8 +37,11 @@ class MainActivity : AppCompatActivity() {
             val intent:Intent = Intent(this, SimpleLocActivity::class.java)
             startActivity(intent)
         }
-        btn2.setOnClickListener {  }
-        btn3.setOnClickListener {  }
+        btn2.setOnClickListener {
+            val intent:Intent = Intent(this, LastKnownLocation::class.java)
+            startActivity(intent) }
+        btn3.setOnClickListener { val intent:Intent = Intent(this, CurrentLocation::class.java)
+            startActivity(intent) }
         btn4.setOnClickListener {  }
         btn5.setOnClickListener {  }
     }

@@ -17,6 +17,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.OpenStreetMapProject">
         <activity
+            android:name=".CurrentLocation"
+            android:exported="false" />
+        <activity
+            android:name=".LastKnownLocation"
+            android:exported="false" />
+        <activity
             android:name=".SimpleLocActivity"
             android:exported="false" />
         <activity
