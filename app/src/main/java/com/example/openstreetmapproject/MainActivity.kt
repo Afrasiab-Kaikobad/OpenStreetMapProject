@@ -46,7 +46,10 @@ class MainActivity : AppCompatActivity() {
             val intent:Intent = Intent(this, PolyLineOnMap::class.java)
             startActivity(intent)
         }
-        btn5.setOnClickListener {  }
+        btn5.setOnClickListener {
+            val intent:Intent = Intent(this, TrackingDemo::class.java)
+            startActivity(intent)
+        }
     }
     private fun requestUserPermissions() {
         val permissions = arrayOf(Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION)

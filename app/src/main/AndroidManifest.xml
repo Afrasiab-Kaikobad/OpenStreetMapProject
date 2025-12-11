@@ -17,6 +17,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.OpenStreetMapProject">
         <activity
+            android:name=".TrackingDemo"
+            android:exported="false" />
+        <activity
             android:name=".PolyLineOnMap"
             android:exported="false" />
         <activity

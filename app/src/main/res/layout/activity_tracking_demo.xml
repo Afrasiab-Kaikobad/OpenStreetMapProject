@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".PolyLineOnMap">
+
+    <ToggleButton
+        android:id="@+id/btnDrawingToggle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textOn="Tracking"
+        android:textOff="Drawing"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <ToggleButton
+        android:id="@+id/btnDemoToggle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textOff = "Demo Off"
+        android:textOn="Demo On"
+        app:layout_constraintStart_toEndOf="@+id/btnDrawingToggle"
+        app:layout_constraintTop_toTopOf="parent" />
+    <RadioGroup
+        android:id="@+id/rgPolgonCircle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintStart_toEndOf="@+id/btnDemoToggle"
+        app:layout_constraintTop_toTopOf="parent">
+        <RadioButton
+            android:id="@+id/rbPolygonTracking"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="Polygon"
+            android:checked="true"/>
+        <RadioButton
+            android:id="@+id/rbCircleTracking"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="Circle"
+            android:checked="false"/>
+
+    </RadioGroup>
+
+
+    <org.osmdroid.views.MapView
+        android:id="@+id/mapviewTracking"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnDrawingToggle"
+        app:layout_constraintBottom_toBottomOf="parent"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
